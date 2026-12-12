@@ -1,0 +1,135 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #5a555534;
+}
+hr{
+    border-color: #dfefff6e ;
+}
+.center{
+    text-align: center;
+}
+
+/* width utilites */
+.w-80{
+    width: 80%;
+}
+.w-90{
+    width: 90%;
+}
+
+/* margin utilites */
+.m-auto{
+    margin: auto;
+}
+.mtop-15{
+    margin-top: 15px;
+}
+.mleft-10{
+    margin-left: 10px;
+
+}
+.m-15{
+    margin: 15px;
+}
+
+
+/* padding utilies */
+.p-20{
+    padding: 20px;
+}
+.p-10{
+    padding: 10px;
+}
+
+
+/* radius utilites */
+.radius-20{
+    border-radius: 20px;
+}
+
+
+/* float utilites */
+.f-left{
+    float: left;
+}
+.f-right{
+    float: right;
+}
+.clear-fix{
+    clear: both;
+}
+
+
+/* bg utilites */
+.bg-blue{
+    background-color: #18487b;
+}
+
+.bg-blue2{
+    background-color: #0b64ad;
+}
+
+.bg-dblue{
+    background-color: #071a35;
+}
+
+.bg-white{
+    background-color: #ffffff;
+}
+
+.bg-white2{
+    background-color: #f2f2ff;
+}
+
+
+/* tcolor utilites */
+.t-lblue{
+    color: #a7dcfb;
+}
+
+.t-lblue2{
+    color: #71b9ee;
+}
+
+.t-blue2{
+    color: #0b64ad;
+}
+
+.t-white{
+    color: white;
+}
+
+
+/* name */
+button{
+    background-color: #2a5685;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+/* about me */
+.image img{
+    width: 150px;
+    border-radius: 50%;
+}
+
+/* skills */
+.container{
+    width: 100%;
+}
+.skills{
+    width: 25%;
+}
+
+/* exp */
+.exp-img img{
+    width: 75px;
+}
